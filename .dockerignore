@@ -1,0 +1,21 @@
+# Exclude Python bytecode files
+*.pyc
+__pycache__
+
+# Exclude system and hidden files
+.*.swp
+.DS_Store
+.vscode/
+
+# Exclude virtual environment directories
+venv/
+.env/
+
+# Exclude any build artifacts or caches
+build/
+dist/
+*.egg-info/
+
+# Exclude any local development files or directories
+local_settings.py
+*.log

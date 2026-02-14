@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+# matplotlib
+# seaborn
+tensorflow
+keras
+pymongo
+fastapi
+lightgbm 
+ipykernel
+python-dotenv
+uvicorn
